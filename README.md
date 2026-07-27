@@ -9,7 +9,7 @@
 
 
 
-<div align="center">
+<div align="left">
 🤖 Hi, I'm Felipe an Electrical Engineering undergrad at UFSCar 🤖  
 <br> <br>
 I split my time between interning at Andritz Hydro and researching robotic control at university. Outside of engineering, you'll find me rolling dice in D&D, gaming, or buried in a good book.
