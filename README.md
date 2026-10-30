@@ -22,7 +22,7 @@ I split my time between interning at Andritz Hydro and researching robotic contr
 <br>
 🔬 MPC control for a free-floating space manipulator
 <br>
-🌍 PT-BR · EN · learning DE & ES
+🌍 PT-BR · EN · ES
 
 
 
